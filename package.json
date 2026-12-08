@@ -1,0 +1,53 @@
+{
+  "name": "korean-business-sales-purchase",
+  "version": "1.0.0",
+  "description": "사업자의 매출·매입 내역과 누계, 가맹점·소비자 사용 내역, 증빙서류 묶음을 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean business sales, purchase, cumulative and evidence document bundles.",
+  "keywords": [
+    "korean",
+    "korea",
+    "business-sales",
+    "business-purchase",
+    "merchant-sales",
+    "사업자매출",
+    "사업자매입",
+    "매출누계",
+    "가맹점매출",
+    "증빙서류",
+    "대출심사서류",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/data_business_sales?utm_source=npm&utm_medium=lib&utm_campaign=korean-business-sales-purchase",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-business-sales-purchase.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-business-sales-purchase/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
