@@ -1,6 +1,6 @@
 {
   "name": "korean-business-sales-purchase",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "사업자의 매출·매입 내역과 누계, 가맹점·소비자 사용 내역, 증빙서류 묶음을 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean business sales, purchase, cumulative and evidence document bundles.",
   "keywords": [
     "korean",
