@@ -34,7 +34,7 @@ export interface RequestBusinessSalesInput {
 	businessNo: string;
 	/** 귀속연도 4자리. 없으면 지난해 */
 	businessYear?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 per onal */
+	/** 사업자 구분. corporate(법인)는 없으면 personal */
 	business_type?: string;
 	/** 대표자 본인 확인 동의. bind_id 가 없으면 true 로 보내야 접수됩니다. 빠지면 인증을 보내지 않고 무과금으로 거절합니다. 결과에 대표자명이 있으면 응답의 bind_id 로 다음 조회에 다시 쓸 수 있습니다. */
 	agreed?: boolean;
@@ -64,7 +64,7 @@ export interface RequestBusinessPurchaseInput {
 	businessNo: string;
 	/** 귀속연도 4자리. 없으면 지난해 */
 	businessYear?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 per onal */
+	/** 사업자 구분. corporate(법인)는 없으면 personal */
 	business_type?: string;
 	/** 대표자 본인 확인 동의. bind_id 가 없으면 true 로 보내야 접수됩니다. 빠지면 인증을 보내지 않고 무과금으로 거절합니다. 결과에 대표자명이 있으면 응답의 bind_id 로 다음 조회에 다시 쓸 수 있습니다. */
 	agreed?: boolean;
@@ -166,7 +166,7 @@ export interface RequestBusinessCertBundleInput {
 	authProvider: string;
 	/** 통신사(authProvider 가 pass 일 때 필수: S, K, L, SA, KA, LA) */
 	telco?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 per onal */
+	/** 사업자 구분. corporate(법인)는 없으면 personal */
 	business_type?: string;
 	/** 사업자등록번호 10자리 */
 	business_no: string;
@@ -184,7 +184,7 @@ export interface RequestBusinessCertBundleInput {
 	email?: string;
 	/** 팩스번호(팩스 발송 시 필수) */
 	fax_no?: string;
-	/** 응답 형식(pdf=PDF만·j on=PDF를 JSON으로 파싱·both=둘 다, 기본 both) */
+	/** 응답 형식(pdf=PDF만·json=PDF를 JSON으로 파싱·both=둘 다, 기본 both) */
 	format?: string;
 	/** 귀속연도 4자리(최근 5년) */
 	year: string;
