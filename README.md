@@ -161,7 +161,7 @@ console.log(result);
 | `telco` | string | 조건부 / Conditional | 통신사(authProvider 가 pass 일 때 필수: S, K, L, SA, KA, LA) | Carrier (required when authProvider is pass: S, K, L, SA, KA, LA) |
 | `businessNo` | string | 필수 / Required | 사업자등록번호 10자리 | Business registration number, 10 digits |
 | `businessYear` | string | 선택 / Optional | 귀속연도 4자리. 없으면 지난해 | Attribution year, 4 digits. Last year if omitted |
-| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 없으면 personal | Business type. For corporate, personal if absent |
+| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal | Business type. corporate requires a joint certificate; personal works with simple authentication or a joint certificate. Defaults to personal. |
 | `agreed` | boolean | 선택 / Optional | 대표자 본인 확인 동의. bind_id 가 없으면 true 로 보내야 접수됩니다. 빠지면 인증을 보내지 않고 무과금으로 거절합니다. 결과에 대표자명이 있으면 응답의 bind_id 로 다음 조회에 다시 쓸 수 있습니다. | Consent to verify the representative's identity. If bind_id is absent, it must be sent as true to be accepted. If missing, authentication is not sent and the request is rejected without charge. If the result contains the representative's name, the bind_id in the response can be reused for the next lookup. |
 
 **응답 샘플 / Sample response** — 값은 개발가이드의 가상 예시이며 개인정보·인증키 모양은 가렸습니다. 실제 값은 조회 대상과 계정에 따라 다릅니다. / Values are fictional examples from the developer guide; personal data and keys are masked. Real values depend on the target and your account.
@@ -309,7 +309,7 @@ console.log(result);
 | `telco` | string | 조건부 / Conditional | 통신사(authProvider 가 pass 일 때 필수: S, K, L, SA, KA, LA) | Carrier (required when authProvider is pass: S, K, L, SA, KA, LA) |
 | `businessNo` | string | 필수 / Required | 사업자등록번호 10자리 | Business registration number, 10 digits |
 | `businessYear` | string | 선택 / Optional | 귀속연도 4자리. 없으면 지난해 | Attribution year, 4 digits. Last year if omitted |
-| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 없으면 personal | Business type. For corporate, personal if absent |
+| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal | Business type. corporate requires a joint certificate; personal works with simple authentication or a joint certificate. Defaults to personal. |
 | `agreed` | boolean | 선택 / Optional | 대표자 본인 확인 동의. bind_id 가 없으면 true 로 보내야 접수됩니다. 빠지면 인증을 보내지 않고 무과금으로 거절합니다. 결과에 대표자명이 있으면 응답의 bind_id 로 다음 조회에 다시 쓸 수 있습니다. | Consent to verify the representative's identity. If bind_id is absent, it must be sent as true to be accepted. If missing, authentication is not sent and the request is rejected without charge. If the result contains the representative's name, the bind_id in the response can be reused for the next lookup. |
 
 **응답 샘플 / Sample response** — 값은 개발가이드의 가상 예시이며 개인정보·인증키 모양은 가렸습니다. 실제 값은 조회 대상과 계정에 따라 다릅니다. / Values are fictional examples from the developer guide; personal data and keys are masked. Real values depend on the target and your account.
@@ -874,7 +874,7 @@ console.log(result);
 | `phone` | string | 필수 / Required | 본인 명의 휴대폰 번호(숫자만) | Mobile phone number in the user's own name (digits only) |
 | `authProvider` | string | 필수 / Required | 간편인증 방식 | Simple authentication method |
 | `telco` | string | 조건부 / Conditional | 통신사(authProvider 가 pass 일 때 필수: S, K, L, SA, KA, LA) | Carrier (required when authProvider is pass: S, K, L, SA, KA, LA) |
-| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 없으면 personal | Business type. For corporate, personal if absent |
+| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal | Business type. corporate requires a joint certificate; personal works with simple authentication or a joint certificate. Defaults to personal. |
 | `business_no` | string | 필수 / Required | 사업자등록번호 10자리 | Business registration number, 10 digits |
 | `engl_yn` | string | 선택 / Optional | 영문 증명 여부 Y/N(기본 N) | Whether to issue an English certificate, Y/N (default N) |
 | `use_purpose` | string | 필수 / Required | 사용용도 코드 2자리. 모르면 99(기타)를 보냅니다. | 2-digit purpose-of-use code. If unknown, send 99 (other). |
